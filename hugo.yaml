@@ -1,8 +1,6 @@
 baseURL: http://0.0.0.0:1313/
-title: Documentation
+title: Homelab
 theme: hugo-book
-
-copyright: "This is a copyright placeholder"
 
 # Book configuration
 disablePathToLower: true
@@ -18,47 +16,26 @@ markup:
   highlight:
     style: base16-snazzy
 
-# Multi-lingual mode config
-# There are different options to translate files
-# See https://gohugo.io/content-management/multilingual/#translation-by-filename
-# And https://gohugo.io/content-management/multilingual/#translation-by-content-directory
-# languages:
-#   en:
-#     languageName: English
-#     contentDir: content
-#     weight: 1
-#   zh:
-#     languageName: Chinese
-#     contentDir: content.zh
-#     weight: 2
-#   he:
-#     languageName: Hebrew
-#     contentDir: content.he
-#     languageDirection: rtl
-#     weight: 3
 
 menu:
   home:
-    - name: "Documentation"
-      pageRef: "/docs/"
+    - name: "Docs"
+      pageRef: "/docs/overview"
       weight: 10
     - name: "Github"
-      url: "https://github.com/alex-shpak/hugo-book/"
+      url: "https://github.com/oskarkerim"
       weight: 20
 
   # before: []
   after:
     - name: "Github"
-      url: "https://github.com/alex-shpak/hugo-book"
+      url: "https://github.com/oskarkerim"
       weight: 10
-
-taxonomies:
-  tag: tags
 
 params:
   # (Optional, default light) Sets color theme: light, dark or auto.
   # Theme 'auto' switches between dark and light modes based on browser/os preferences
-  BookTheme: "light"
+  BookTheme: "auto"
 
   # (Optional, default none) Controls table of contents visibility on right side of pages.
   # Start and end levels can be controlled with markup.tableOfContents setting.
@@ -67,7 +44,7 @@ params:
 
   # (Optional, default favicon.png) Set the path to a favicon file.
   # If the favicon is /static/favicon.png then the path would be favicon.png
-  # BookFavicon: "favicon.png"
+  BookFavicon: "favicon.png"
 
   # (Optional, default none) Set the path to a logo for the book.
   # If the logo is /static/logo.png then the path would be logo.png
@@ -92,7 +69,7 @@ params:
   # - In git information
   # - In blog posts
   # https://gohugo.io/functions/time/format/
-  # BookDateFormat: "January 2, 2006"
+  BookDateFormat: "2 Jan, 2006"
 
   # (Optional, default true) Enables search function with flexsearch,
   # Index is built on fly, therefore it might slowdown your website.
