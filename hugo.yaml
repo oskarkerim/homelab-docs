@@ -19,9 +19,9 @@ markup:
 
 menu:
   home:
-    - name: "Docs"
-      pageRef: "/docs/overview"
-      weight: 10
+     # - name: "Docs"
+     # pageRef: "/docs/overview"
+     # weight: 10
     - name: "Github"
       url: "https://github.com/oskarkerim"
       weight: 20
